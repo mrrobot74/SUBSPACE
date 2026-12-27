@@ -1,0 +1,33 @@
+# Python bytecode & environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Large binary models, Whisper caches, neural voice packs & llama.cpp/CUDA binaries
+# (All GGUF models, Whisper STT & Kokoro/Piper voices are downloadable directly inside SUBSPACE)
+subspace/models/*
+!subspace/models/.gitkeep
+subspace/voices/*
+!subspace/voices/.gitkeep
+subspace/bin/*
+!subspace/bin/.gitkeep
+
+# Local user runtime configs & savegames
+subspace/saves/*
+!subspace/saves/.gitkeep
+subspace/subspace_config.json
+subspace/audio_settings.json
+
+# OS / Editor temporary files
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
