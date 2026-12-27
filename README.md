@@ -9,6 +9,22 @@ Die App verbindet ein lokales LLM (`llama.cpp` via `llama-server.exe` mit NVIDIA
 
 ---
 
+## Screenshots
+
+| Taktische Brücke (DE · LCARS Cyan · Feind-Gegenfeuer & Intercom) | Nostromo Amber HUD & Silent Running Stealth (EN) |
+| :---: | :---: |
+| ![Tactical Bridge DE](docs/screenshots/01_bridge_tactical_combat_de.png) | ![Nostromo Amber Stealth EN](docs/screenshots/02_bridge_amber_stealth_en.png) |
+
+| Polnische Lokalisierung & Tactical Red HUD (PL) | Pre-Flight-Konfiguration & KI-Crew-Generator |
+| :---: | :---: |
+| ![Polish Tactical Red HUD](docs/screenshots/03_bridge_polish_pl.png) | ![Pre-Flight Crew Setup](docs/screenshots/04_preflight_crew_setup.png) |
+
+| FTL-Sternenkarte, Hangar & 18+ Schwarzmarkt | Kompakte 3-Tab-Settings (KI-Engine & 6 Live-Sampling-Regler) |
+| :---: | :---: |
+| ![FTL Star Map & Black Market](docs/screenshots/05_starmap_hangar_blackmarket.png) | ![AI Engine & Sampling Settings](docs/screenshots/06_settings_ai_engine.png) |
+
+---
+
 ## Highlights & Features (v4.0)
 
 - **Lokales LLM (`llama.cpp` CUDA / Vulkan) & Live-Tuning:**
